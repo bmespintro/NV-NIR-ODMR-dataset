@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: 2026 Bence Göblyös
+# SPDX-License-Identifier: MIT
+#
+# Lint, tests and the full analysis for changes to the analysis code.
+name: analysis
+
+on:
+  push:
+    paths: ["analysis/**", ".github/workflows/analysis.yml"]
+  pull_request:
+    paths: ["analysis/**", ".github/workflows/analysis.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: analysis
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: analysis
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: python -m pip install ruff==0.16.9
+      - run: ruff check .
+      - run: ruff format --check .
+
+  reference:
+    # The pinned environment of pylock.toml reproduces reference/.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install the environment of the reference run
+        run: |
+          python -m pip install uv
+          uv venv .venv
+          uv pip sync --python .venv pylock.toml
+          uv pip install --python .venv pytest
+      - name: Tests, and the full analysis compared with reference/
+        run: .venv/bin/python -m pytest
