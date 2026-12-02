@@ -1,0 +1,20 @@
+{
+ "bands": {
+  "1042 nm (ZPL + background)": {
+   "lockin": 0.17361128276932064,
+   "on_off": 0.15781676404001435
+  },
+  "1370 nm = second-order image of 685 nm (visible)": {
+   "lockin": -0.08653461093678322,
+   "on_off": -0.07845275663075384
+  },
+  "950 nm (triplet phonon-sideband tail)": {
+   "lockin": -0.07975786866804209,
+   "on_off": -0.11289875299475047
+  }
+ },
+ "zpl_background_subtracted": {
+  "lockin": 0.2868954504445585,
+  "on_off": 0.2812568453403043
+ }
+}

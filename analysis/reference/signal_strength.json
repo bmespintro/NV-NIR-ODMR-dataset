@@ -1,0 +1,67 @@
+{
+ "n_sweeps": 20,
+ "noise_floor_uv": 12.95003768902199,
+ "table": [
+  {
+   "wavelength_nm": 1042,
+   "energy_below_zpl_mev": 0.0,
+   "signal_mv": 46.399495,
+   "relative_to_zpl": 1.0,
+   "sweep_to_sweep_relative_sd": 0.029239826502159966,
+   "snr_single_sweep": 34.19992933015965,
+   "snr_mean": 152.94673361585166
+  },
+  {
+   "wavelength_nm": 1310,
+   "energy_below_zpl_mev": 243.42327382748974,
+   "signal_mv": 4.3706049,
+   "relative_to_zpl": 0.09419509630438866,
+   "sweep_to_sweep_relative_sd": 0.009251592745233734,
+   "snr_single_sweep": 108.0894963210722,
+   "snr_mean": 483.39092285526175
+  },
+  {
+   "wavelength_nm": 1550,
+   "energy_below_zpl_mev": 389.9694758466968,
+   "signal_mv": 0.26598154999999996,
+   "relative_to_zpl": 0.0057324233809010194,
+   "sweep_to_sweep_relative_sd": 0.02712770929107416,
+   "snr_single_sweep": 36.86267754015745,
+   "snr_mean": 164.85490562489358
+  },
+  {
+   "wavelength_nm": 1800,
+   "energy_below_zpl_mev": 501.06642297931336,
+   "signal_mv": 0.020179866699999997,
+   "relative_to_zpl": 0.0004349156537156277,
+   "sweep_to_sweep_relative_sd": 0.34273741719153766,
+   "snr_single_sweep": 2.9176855220366944,
+   "snr_mean": 13.048286328482021
+  }
+ ],
+ "zpl_drift": {
+  "first_mv": 43.480160000000005,
+  "last_mv": 47.76903999999999,
+  "relative_change": 0.09863993140779592
+ },
+ "microwave_frequency_ghz": {
+  "earlier": 2.87,
+  "later": 2.874
+ },
+ "repeatability": {
+  "1310": {
+   "earlier_mv": 4.032497725,
+   "later_mv": 4.3706049,
+   "later_over_earlier": 1.0838455959699271
+  },
+  "1550": {
+   "earlier_mv": 0.23904926499999993,
+   "later_mv": 0.26598155,
+   "later_over_earlier": 1.1126641615066253
+  }
+ },
+ "ratio_1550_1310": {
+  "earlier": 0.059280694324508255,
+  "later": 0.06085691937058873
+ }
+}

@@ -1,0 +1,7 @@
+# Python >= 3.10. Lower bounds: the oldest releases that work with NumPy 2,
+# which numpy.trapezoid needs. pylock.toml pins the versions that produced
+# the reference results.
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8.4
+lmfit>=1.3

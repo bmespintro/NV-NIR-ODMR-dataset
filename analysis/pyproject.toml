@@ -1,0 +1,31 @@
+# Settings for ruff and pytest. The analysis is a collection of scripts, not
+# an installable package, so this file has no [project] table; the
+# dependencies are in requirements.txt.
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "N", "D", "UP", "B", "ANN", "S", "PT", "RUF", "NPY"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.ruff.lint.pep8-naming]
+# Physics symbols keep the notation of the SI.
+extend-ignore-names = [
+    "A", "D", "E", "H", "P", "R", "W", "D_*", "E_*", "SX", "SY", "SZ", "SX2_MINUS_SY2",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# The script names start with the step number, which is not a valid module name.
+"[0-9][0-9]_*.py" = ["N999"]
+# pytest checks results with assert.
+"tests/*" = ["S101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
+markers = ["slow: runs the complete analysis (about 80 s)"]

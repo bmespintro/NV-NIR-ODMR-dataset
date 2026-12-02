@@ -1,0 +1,39 @@
+{
+ "positive_between_nm": [
+  1030,
+  1900
+ ],
+ "is_positive": true,
+ "last_negative_below_zpl_nm": 1028.0,
+ "second_order_zpl_ratio": 0.009476675245813786,
+ "maxima": [
+  {
+   "wavelength_nm": 1042.0,
+   "energy_below_zpl_mev": 0.0
+  },
+  {
+   "wavelength_nm": 1076.0,
+   "energy_below_zpl_mev": 37.59804352867313
+  },
+  {
+   "wavelength_nm": 1124.0,
+   "energy_below_zpl_mev": 86.80527989904441
+  },
+  {
+   "wavelength_nm": 1214.5,
+   "energy_below_zpl_mev": 169.00135275608474
+  }
+ ],
+ "multiphonon_fraction": {
+  "1215": {
+   "energy_below_zpl_mev": 169.42146227972478,
+   "fraction": 0.3290583812046172
+  },
+  "1260": {
+   "energy_below_zpl_mev": 205.8659634555038,
+   "fraction": 0.2310236959112701
+  }
+ },
+ "poisson_weight_n_ge_2": 0.22751764649286177,
+ "huang_rhys_s": 0.9
+}

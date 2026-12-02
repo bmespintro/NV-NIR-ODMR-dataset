@@ -1,0 +1,8 @@
+# Written by the scripts; process_all.py regenerates them.
+/results/
+
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.direnv/
