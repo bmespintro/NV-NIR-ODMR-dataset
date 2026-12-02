@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: >-
+  If you use these data or the analysis code, please cite the paper given
+  under preferred-citation and this repository.
+type: dataset
+title: >-
+  NV-NIR-ODMR dataset: data and analysis code for wavelength-resolved
+  near-infrared ODMR of nitrogen-vacancy centers
+authors: &authors
+  - family-names: Göblyös
+    given-names: B.
+    orcid: "https://orcid.org/0009-0007-4399-7962"
+  - family-names: Kollarics
+    given-names: S.
+    orcid: "https://orcid.org/0000-0002-0826-7928"
+  - family-names: Kucsera
+    given-names: R.
+    orcid: "https://orcid.org/0009-0003-8889-6509"
+  - family-names: Plitt
+    given-names: D.
+    orcid: "https://orcid.org/0009-0005-7364-9518"
+  - family-names: Koltai
+    given-names: K.
+  - family-names: Forró
+    given-names: L.
+    orcid: "https://orcid.org/0000-0002-3513-328X"
+  - family-names: Márkus
+    given-names: B. G.
+    orcid: "https://orcid.org/0000-0003-1472-0482"
+  - family-names: Simon
+    given-names: F.
+    orcid: "https://orcid.org/0000-0001-9822-4309"
+repository-code: "https://github.com/bmespintro/NV-NIR-ODMR-dataset"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - NV center
+  - optically detected magnetic resonance
+  - near-infrared emission
+  - singlet transition
+  - telecommunication wavelengths
+preferred-citation:
+  type: article
+  title: >-
+    Wavelength-Resolved Near-Infrared ODMR of Nitrogen-Vacancy Centers
+    Extending into Telecommunication Bands
+  authors: *authors
+  journal: Advanced Quantum Technologies
+  status: submitted
+  year: 2026
