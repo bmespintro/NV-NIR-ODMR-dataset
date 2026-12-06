@@ -46,6 +46,7 @@ preferred-citation:
     Wavelength-Resolved Near-Infrared ODMR of Nitrogen-Vacancy Centers
     Extending into Telecommunication Bands
   authors: *authors
-  journal: Advanced Quantum Technologies
-  status: submitted
+  journal: arXiv cond-mat.mtrl-sci
+  status: preprint
+  doi: "10.48550/arXiv.2605.14697"
   year: 2026
